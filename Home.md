@@ -1,3 +1,3 @@
 Welcome to the Lovelyripple wiki!
 
-Testing Azure Webhook!
+Testing Azure Webhook.
